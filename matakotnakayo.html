@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple JS Program</title>
+</head>
+<body>
+
+  <h2>Simple Greeting App</h2>
+  <button onclick="greetUser()">Click Me</button>
+  <p id="message"></p>
+
+  <script>
+    function greetUser() {
+      let name = prompt("What is your name?");
+      document.getElementById("message").innerText = "Hello, " + name + "! Welcome to JavaScript.";
+    }
+  </script>
+
+</body>
+</html>
